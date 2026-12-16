@@ -1,10 +1,32 @@
 # qq-addressedness-gate
 
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](https://github.com/Weijun-Sun08/qq-addressedness-gate)
+[![ChinaXiv](https://img.shields.io/badge/ChinaXiv-202611.00331-blue)](https://chinaxiv.org/abs/202611.00331)
+[![DOI](https://img.shields.io/badge/DOI-10.12074%2F202611.00331-blue)](https://doi.org/10.12074/202611.00331)
 
 A small, dependency-free Node.js library that decides **whether a group-chat message is addressed to a bot**, and then hands the message to **any OpenAI-compatible chat model**.
 
 The hard part of a group-chat bot is not answering — it is knowing when *not* to answer. This package isolates that decision behind a plain function so it can be tested, replaced, and reused with different chat backends.
+
+## Paper
+
+The method and evaluation are described in the preprint:
+
+**Deciding When a Group-Chat Bot Should Speak: A Reproducible Gate for Addressedness**  
+Weijun Sun, Central South University
+
+- ChinaXiv: [202611.00331](https://chinaxiv.org/abs/202611.00331) — 中文标题：群聊机器人何时该说话：一种可复现的接话判定方法
+- DOI: [10.12074/202611.00331](https://doi.org/10.12074/202611.00331)
+
+```bibtex
+@misc{sun2026addressedness,
+  title        = {Deciding When a Group-Chat Bot Should Speak: A Reproducible Gate for Addressedness},
+  author       = {Sun, Weijun},
+  year         = {2026},
+  howpublished = {ChinaXiv},
+  doi          = {10.12074/202611.00331},
+  note         = {ChinaXiv:202611.00331}
+}
+```
 
 ## What it does
 
@@ -245,7 +267,6 @@ Add `--host 0.0.0.0` if the bot runs in another container or machine.
 ## License
 
 MIT.
-
 
 
 
